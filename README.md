@@ -114,11 +114,11 @@ I design and deliver infrastructure automation on **VMware Cloud Foundation**, w
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Orchestrator disk full on VCF Automation 9.1: cleaning up a 7.7 GB __SYSTEM.git](https://cloudblogger.co.in/2026/12/01/orchestrator-system-git-cleanup-vcf-automation-9/)
+- [Custom disks with drive letters and labels in VCF Automation, without Cloudbase-Init](https://cloudblogger.co.in/2026/12/01/custom-disks-drive-letters-labels-vcf-automation-without-cloudbase-init/)
 - [vcf-ops-mpb-mcp: build VCF Operations management packs with Claude](https://cloudblogger.co.in/2026/11/30/vcf-ops-mpb-mcp-build-vcf-operations-management-packs-with-claude/)
 - [Private AI on a budget: a CPU-only Ollama VM as a VCF Automation catalog item](https://cloudblogger.co.in/2026/11/30/private-ai-on-a-budget-a-cpu-only-ollama-vm-as-a-vcf-automation-catalog-item/)
 - [Trigger-based long-running workflows in Orchestrator: wait for a vCenter task without a busy thread](https://cloudblogger.co.in/2026/11/25/trigger-based-long-running-workflows-in-orchestrator/)
-- [Data Objects in Orchestrator](https://cloudblogger.co.in/2026/11/24/data-objects-in-orchestrator/)
-- [Deploy Ansible AWX with VCF Automation and add it as an Ansible integration](https://cloudblogger.co.in/2026/11/19/deploy-ansible-awx-with-vcf-automation-and-add-it-as-an-ansible-integration/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://cloudblogger.co.in">➡️ Read more on cloudblogger.co.in</a></p>
