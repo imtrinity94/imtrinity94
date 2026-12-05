@@ -114,11 +114,11 @@ I design and deliver infrastructure automation on **VMware Cloud Foundation**, w
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Moving vRO code from 8.x to 9.x: what to check before you migrate](https://cloudblogger.co.in/2026/12/05/vro-8-to-9-code-migration-checks/)
 - [Event topics compared: vRA 8.x, VCF Automation 9 VM Apps and All Apps](https://cloudblogger.co.in/2026/12/04/event-topics-compared-vra-8-x-vcf-automation-9-vm-apps-and-all-apps/)
 - [Build a Windows Cloudbase-Init template for VCF Automation, fully automated](https://cloudblogger.co.in/2026/12/03/build-a-windows-cloudbase-init-template-for-vcf-automation-fully-automated/)
 - [Guest OS Script Engine: one Orchestrator workflow for scripts inside any VM](https://cloudblogger.co.in/2026/12/02/guest-os-script-engine-orchestrator/)
 - [Orchestrator disk full on VCF Automation 9.1: cleaning up a 7.7 GB __SYSTEM.git](https://cloudblogger.co.in/2026/12/01/orchestrator-system-git-cleanup-vcf-automation-9/)
-- [Custom disks with drive letters and labels in VCF Automation, without Cloudbase-Init](https://cloudblogger.co.in/2026/12/01/custom-disks-drive-letters-labels-vcf-automation-without-cloudbase-init/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://cloudblogger.co.in">➡️ Read more on cloudblogger.co.in</a></p>
