@@ -114,11 +114,11 @@ I design and deliver infrastructure automation on **VMware Cloud Foundation**, w
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Automating the Build Tools for VMware Aria Setup on macOS and Windows](https://cloudblogger.co.in/2026/12/09/automating-the-build-tools-for-vmware-aria-setup-on-macos-and-windows/)
+- [Multi-Writer GFS2 Disk for Two Ubuntu VMs with VCF Automation and Orchestrator](https://cloudblogger.co.in/2026/12/09/multi-writer-gfs2-disk-for-two-ubuntu-vms-with-vcf-automation-and-orchestrator/)
 - [Deploy Docker host in VCF Automation](https://cloudblogger.co.in/2026/12/08/repeatable-docker-host-ova-vcf-automation/)
 - [VCFA Ledger: What vRO Packages Do for Orchestrator, Now for VCF Automation](https://cloudblogger.co.in/2026/12/07/vcfa-ledger-what-vro-packages-do-for-orchestrator-now-for-vcf-automation/)
 - [Multi-Writer Shared Disk for Two Windows VMs with VCF Automation and Orchestrator](https://cloudblogger.co.in/2026/12/06/multi-writer-shared-disk-for-two-vms-with-vcf-automation-and-orchestrator/)
-- [Moving vRO code from 8.x to 9.x: what to check before you migrate](https://cloudblogger.co.in/2026/12/05/vro-8-to-9-code-migration-checks/)
-- [Event topics compared: vRA 8.x, VCF Automation 9 VM Apps and All Apps](https://cloudblogger.co.in/2026/12/04/event-topics-compared-vra-8-x-vcf-automation-9-vm-apps-and-all-apps/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://cloudblogger.co.in">➡️ Read more on cloudblogger.co.in</a></p>
