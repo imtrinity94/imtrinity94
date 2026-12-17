@@ -114,11 +114,11 @@ I design and deliver infrastructure automation on **VMware Cloud Foundation**, w
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Bulk Delete Deployments from the VCF Automation catalog](https://cloudblogger.co.in/2026/12/17/bulk-delete-deployments-vcf-automation-catalog/)
 - [Run Terraform from VCF Operations Orchestrator over SSH](https://cloudblogger.co.in/2026/12/16/run-terraform-from-vcf-orchestrator/)
 - [A Workflow Runs dashboard for VCF Orchestrator in VCF Operations](https://cloudblogger.co.in/2026/12/11/vcf-orchestrator-workflow-runs-dashboard-vcf-operations/)
 - [16 lesser-known cloud template properties in VCF Automation, tested with and without](https://cloudblogger.co.in/2026/12/10/vcf-automation-cloud-template-flags-tested/)
 - [The Net Plug-in in Orchestrator: FTP, IMAP, POP3 and Telnet Classes Explained with Use Cases](https://cloudblogger.co.in/2026/12/10/net-plug-in-in-orchestrator-ftp-imap-pop3-telnet/)
-- [Automating the Build Tools for VMware Aria Setup on macOS and Windows](https://cloudblogger.co.in/2026/12/09/automating-the-build-tools-for-vmware-aria-setup-on-macos-and-windows/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://cloudblogger.co.in">➡️ Read more on cloudblogger.co.in</a></p>
