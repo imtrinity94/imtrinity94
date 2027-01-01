@@ -114,11 +114,11 @@ I design and deliver infrastructure automation on **VMware Cloud Foundation**, w
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [MongoDB as a self-service catalog item in VCF Automation, end to end](https://cloudblogger.co.in/2027/01/01/mongodb-self-service-catalog-item-vcf-automation/)
 - [I Missed Tank 90, So I Built My Own using Claude: Meet Rubble Guard](https://cloudblogger.co.in/2026/12/29/rubble-guard-tank-90-android-game/)
 - [Custom resources in VCF Automation 9 with Orchestrator Dynamic Types: a real end-to-end example](https://cloudblogger.co.in/2026/12/19/custom-resource-vcf-automation-orchestrator-dynamic-types/)
 - [Bulk Delete Deployments from the VCF Automation catalog](https://cloudblogger.co.in/2026/12/17/bulk-delete-deployments-vcf-automation-catalog/)
 - [Run Terraform from VCF Operations Orchestrator over SSH](https://cloudblogger.co.in/2026/12/16/run-terraform-from-vcf-orchestrator/)
-- [A Workflow Runs dashboard for VCF Orchestrator in VCF Operations](https://cloudblogger.co.in/2026/12/11/vcf-orchestrator-workflow-runs-dashboard-vcf-operations/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://cloudblogger.co.in">➡️ Read more on cloudblogger.co.in</a></p>
